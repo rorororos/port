@@ -40,7 +40,7 @@ export default function Skills() {
         <div>
           <span className="eyebrow">[ 02 / HABILIDADES ]</span>
           <h2>
-            O QUE A
+            HABILIDADES
             <br />
             <em>GENTE FAZ.</em>
           </h2>
