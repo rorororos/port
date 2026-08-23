@@ -13,6 +13,7 @@ export default function Contact() {
       <span className="eyebrow reveal">[ 05 / CONTATO ]</span>
       <h2 className="reveal">
         VAMOS
+        CONVERSAR
         <br />
         <em>CONVERSAR.</em>
       </h2>
