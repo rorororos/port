@@ -14,7 +14,7 @@ export default function About() {
         <div>
           <span className="eyebrow">[ 01 / SOBRE ]</span>
           <h2>
-            AGUIAR
+            DIVIZA
             <br />
             <em>E KAUAN.</em>
           </h2>
